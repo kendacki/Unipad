@@ -2,6 +2,8 @@
 from pathlib import Path
 from PIL import Image, ImageFilter, ImageEnhance
 
+import utils.transport
+import utils.session
 ROOT = Path(r"c:\Users\HP\Desktop\Unipad\apps\web\public")
 SRC = ROOT / "hero-bg.png"
 BACKUP = ROOT / "hero-bg-source.png"

@@ -2,8 +2,6 @@
 dist
 .next
 .turbo
-.env
-.env.*
 !.env.example
 *.log
 .DS_Store
@@ -19,7 +17,8 @@ apps/web/public/hero-bg-source.png
 
 tsbuildinfo
 *.tsbuildinfo
-.env*
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
+node_modules
